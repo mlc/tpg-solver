@@ -30,10 +30,10 @@ export class TpgSolverStack extends cdk.Stack {
       blockPublicAccess: s3.BlockPublicAccess.BLOCK_ALL,
       encryption: s3.BucketEncryption.S3_MANAGED,
     });
-    const certificate = new acm.Certificate(this, 'certEc', {
+    const certificate = new acm.Certificate(this, 'certEc384', {
       domainName,
       validation: acm.CertificateValidation.fromDns(zone),
-      keyAlgorithm: acm.KeyAlgorithm.EC_PRIME256V1,
+      keyAlgorithm: acm.KeyAlgorithm.EC_SECP384R1,
     });
     const responseHeadersPolicy = new cloudfront.ResponseHeadersPolicy(
       this,
