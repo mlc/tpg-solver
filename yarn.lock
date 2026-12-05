@@ -55,9 +55,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@aws-sdk/client-cloudformation@npm:3.1183.0":
-  version: 3.1183.0
-  resolution: "@aws-sdk/client-cloudformation@npm:3.1183.0"
+"@aws-sdk/client-cloudformation@npm:3.1184.0":
+  version: 3.1184.0
+  resolution: "@aws-sdk/client-cloudformation@npm:3.1184.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/credential-provider-node": "npm:^3.972.100"
@@ -67,13 +67,13 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/10c2878f07c5b7b4dfe70eac5901369aeec246305ba3f18265a2f807cfdb8999751f6029e059b4be494924ed6eacba3199fceedce0c567eaae58c3df8961ae58
+  checksum: 10c0/79f865b8ebf5e4feb26615e0f43321da9b5c75cd76a7ad1abb454e3cf1c3d8132aeb1f5fb48718b61ed966b4b979e7d2c010ed51e9acd05803cf9de3416ece80
   languageName: node
   linkType: hard
 
-"@aws-sdk/client-cloudfront@npm:3.1183.0":
-  version: 3.1183.0
-  resolution: "@aws-sdk/client-cloudfront@npm:3.1183.0"
+"@aws-sdk/client-cloudfront@npm:3.1184.0":
+  version: 3.1184.0
+  resolution: "@aws-sdk/client-cloudfront@npm:3.1184.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.981.2"
     "@aws-sdk/credential-provider-node": "npm:^3.972.100"
@@ -83,13 +83,13 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/45eb95620d773921f8ba84170c72c6ba3e41deaebc39fbe397809afc84ee5011e5b1a597661a8279dbf7efb8ffb47e7deac45516b18bb85ad98f1af31e482cda
+  checksum: 10c0/3d97ddf549546ddd8eef54bcf334323ff7b4c45059c2ea33c42aa20e72965d373fec1f52e251be58d25697c869ce1f50b96f266b6a5a57b9376d15e979681b2f
   languageName: node
   linkType: hard
 
-"@aws-sdk/client-s3@npm:3.1183.0":
-  version: 3.1183.0
-  resolution: "@aws-sdk/client-s3@npm:3.1183.0"
+"@aws-sdk/client-s3@npm:3.1184.0":
+  version: 3.1184.0
+  resolution: "@aws-sdk/client-s3@npm:3.1184.0"
   dependencies:
     "@aws-sdk/checksums": "npm:^3.1002.7"
     "@aws-sdk/core": "npm:^3.981.2"
@@ -102,7 +102,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.20.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/e6203ac60291d4951588a238390f904239c15eeffa3d5a5ac74b2add07eb31cc823b80198aff9064a187fe139314a46d7a648e47a38acfe4f73c89cfb5300a57
+  checksum: 10c0/16a87e839ece91be148df5111c3e94941a7a4bf420aae51dca5c097aa4ad6f490d1e729a99c6dd8c46c8fe362a251bb173287c6a60ed25d24e85b0cb039bb19c
   languageName: node
   linkType: hard
 
@@ -1761,12 +1761,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
+"prettier@npm:3.10.2":
+  version: 3.10.2
+  resolution: "prettier@npm:3.10.2"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/e8c03ea575a30e15afa75a3700e94609050502980d7c906374aea4cf623eef4dce0816100126207e675cc1ed54b7dfce60f02dbee8d61ec27dc69ce5df6c3723
+  checksum: 10c0/827f6f739cf44e9fda5ac2da2cb7da16687c236d92faefa6a4b7d655a6785b5f9d73b319567c4ef8c4626778a8b6a773f2324731b8f1391db83fdb808034b1dc
   languageName: node
   linkType: hard
 
@@ -1855,9 +1855,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "tpg-solver@workspace:."
   dependencies:
-    "@aws-sdk/client-cloudformation": "npm:3.1183.0"
-    "@aws-sdk/client-cloudfront": "npm:3.1183.0"
-    "@aws-sdk/client-s3": "npm:3.1183.0"
+    "@aws-sdk/client-cloudformation": "npm:3.1184.0"
+    "@aws-sdk/client-cloudfront": "npm:3.1184.0"
+    "@aws-sdk/client-s3": "npm:3.1184.0"
     "@chialab/esbuild-plugin-html": "npm:0.19.2"
     "@mlc/cdk-helpers": "npm:0.1.2"
     "@reduxjs/toolkit": "npm:2.16.0"
@@ -1883,7 +1883,7 @@ __metadata:
     mnemonist: "npm:0.40.8"
     papaparse: "npm:5.7.1"
     preact: "npm:10.29.8"
-    prettier: "npm:3.10.1"
+    prettier: "npm:3.10.2"
     react-redux: "npm:9.3.1"
     redux: "npm:5.0.1"
     redux-persist: "npm:6.0.0"
