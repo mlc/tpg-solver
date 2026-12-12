@@ -21,7 +21,7 @@
     "@aws-sdk/client-s3": "3.1183.0",
     "@chialab/esbuild-plugin-html": "0.19.2",
     "@mlc/cdk-helpers": "0.1.2",
-    "@trivago/prettier-plugin-sort-imports": "6.0.3",
+    "@trivago/prettier-plugin-sort-imports": "7.0.0",
     "@types/geojson": "7946.0.16",
     "@types/node": "24.19.4",
     "@types/papaparse": "5.5.2",
