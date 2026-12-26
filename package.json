@@ -38,7 +38,7 @@
     "typescript": "6.0.3"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "2.16.0",
+    "@reduxjs/toolkit": "2.17.0",
     "@turf/distance": "7.5.1",
     "@turf/helpers": "7.5.1",
     "@turf/invariant": "7.5.1",
@@ -47,9 +47,9 @@
     "geographiclib-dms": "2.2.0",
     "geographiclib-geodesic": "2.2.0",
     "mnemonist": "0.40.8",
-    "papaparse": "5.7.1",
+    "papaparse": "5.7.2",
     "preact": "10.29.8",
-    "react-redux": "9.3.1",
+    "react-redux": "9.3.3",
     "redux": "5.0.1",
     "redux-persist": "6.0.0",
     "tslib": "2.9.1"
